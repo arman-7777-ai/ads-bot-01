@@ -1,0 +1,39 @@
+{
+  "name": "metaos-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "METAOS — Enterprise AI Operating System for Meta Ads & Shopify",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev",
+    "dev:all": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "test": "turbo run test",
+    "clean": "turbo run clean && rimraf node_modules"
+  },
+  "devDependencies": {
+    "turbo": "2.0.0",
+    "typescript": "5.5.4",
+    "rimraf": "5.0.7",
+    "zod": "3.23.8",
+    "@types/node": "20.14.10",
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "framer-motion": "^11.2.10",
+    "lucide-react": "^0.395.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.5"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}
